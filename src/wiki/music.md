@@ -3,7 +3,7 @@
 
 目前，《隐藏之年》相关原声带由[FREirc](https://www.ctnstudios.top/wiki/members/frc/)和LnW制作。
 ## 原创歌曲曲目
-*注：按照制作顺序。*
+*注：按照歌曲制作顺序。*
 - [雷光战曲｜Thunderclap March](https://www.bilibili.com/video/BV1tFRKYzE2n) 由[FREirc](https://www.ctnstudios.top/wiki/members/frc/)作/编曲
 - [平原遐想｜Plain Thoughts](https://www.bilibili.com/video/BV1iFJVzbEs1) 由[FREirc](https://www.ctnstudios.top/wiki/members/frc/)作/编曲
 - [沙海古音｜Echoes of Sand Sea](https://www.bilibili.com/video/BV1hVAyzAEVx) 由[LnW](https://www.ctnstudios.top/wiki/members/lnw/)作/编曲
