@@ -3,8 +3,7 @@ import { h } from "vue";
 import type { Theme } from "vitepress";
 import DefaultTheme from "vitepress/theme";
 import "./style.css";
-import { Gallery } from "@miletorix/vitepress-gallery"; // [!code ++]
-import "@miletorix/vitepress-gallery/style.css"; // [!code ++]
+import Gallery from "./components/Gallery.vue";
 import VPSwiper from "@cssnr/vitepress-swiper";
 import "@cssnr/vitepress-swiper/style.css";
 import {
@@ -32,7 +31,7 @@ export default {
     });
   },
   enhanceApp(ctx) {
-    ctx.app.component("Gallery", Gallery); // [!code ++]
+    ctx.app.component("Gallery", Gallery);
     ctx.app.component("VPSwiper", VPSwiper);
     ctx.app.component("VersionDisplay", VersionDisplay);
     ctx.app.component("Card", Card);
