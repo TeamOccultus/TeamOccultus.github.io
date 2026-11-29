@@ -11,9 +11,6 @@ importers:
       '@cssnr/vitepress-swiper':
         specifier: ^0.3.1
         version: 0.3.1(swiper@14.0.1)(vue@3.5.35)
-      '@miletorix/vitepress-gallery':
-        specifier: ^1.0.1
-        version: 1.0.1(vue@3.5.35)
       node-fetch:
         specifier: ^3.3.2
         version: 3.3.2
@@ -247,11 +244,6 @@ packages:
 
   '@jridgewell/sourcemap-codec@1.5.5':
     resolution: {integrity: sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og==}
-
-  '@miletorix/vitepress-gallery@1.0.1':
-    resolution: {integrity: sha512-ZPm9C7GV0zb7y5r2Mx7ijh2uBw6ylLL3FLLLVi0k2UcFPf/WOTnKcACO1n3oG7Udt222as+LwX96+i8Wv9A8VA==}
-    peerDependencies:
-      vue: ^3.0.0
 
   '@nolebase/markdown-it-element-transform@2.18.2':
     resolution: {integrity: sha512-uA0QR2BC4qN2fT/MODFghCO4v7Y1dEZD7lMgz17Ma2El+74KSVLaDxQtIMkA0Vs67QmjLKK99wo/LOVdPsPNMg==}
@@ -1064,10 +1056,6 @@ snapshots:
   '@iconify/types@2.0.0': {}
 
   '@jridgewell/sourcemap-codec@1.5.5': {}
-
-  '@miletorix/vitepress-gallery@1.0.1(vue@3.5.35)':
-    dependencies:
-      vue: 3.5.35
 
   '@nolebase/markdown-it-element-transform@2.18.2(markdown-it@14.3.0)':
     dependencies:

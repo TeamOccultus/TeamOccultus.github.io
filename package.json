@@ -21,7 +21,6 @@
   },
   "dependencies": {
     "@cssnr/vitepress-swiper": "^0.3.1",
-    "@miletorix/vitepress-gallery": "^1.0.1",
     "node-fetch": "^3.3.2",
     "vitepress-plugin-image-preview": "^0.1.3"
   }
